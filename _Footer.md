@@ -4,7 +4,4 @@
 [Server](https://app.fffutu.re/)
 
 
-[Home](backend/wiki)
-
-
 [Sonstiges](https://bit.ly/39nsDPf)
