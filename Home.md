@@ -8,7 +8,7 @@ Hier erhälst du einen kurzen Überblick über das Repository.
 * [Ghost](wiki/Ghost)
 
 ## Unterstützung bei der Entwicklung
-* [ESLint/Prettier](wiki/ESLintPrettier)
+* [ESLint/Prettier](wiki/ESLint-und-Prettier)
 * [Nodemon](wiki/Nodemon)
 * [Jest](wiki/Jest)
 
