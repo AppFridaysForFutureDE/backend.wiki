@@ -1,1 +1,1 @@
-Jest ist ein Tool für Unittests. Es kann mit `npm test` gestartet werden. Tests liegen im Ordner /src/tests.
+[Jest](https://jestjs.io/) ist ein Tool für Unittests. Es kann mit `npm test` gestartet werden. Tests liegen im Ordner /src/tests.
