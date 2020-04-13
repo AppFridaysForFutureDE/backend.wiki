@@ -1,1 +1,1 @@
-# Ghost
+Ghost ist ein Headless CMS, d.h. Content wird ohne Formatierung gespeichert und zurückgegeben. Es verwendet MySQL zum Speichern der Daten. Beide werden als Image von [Dockerhub](https://hub.docker.com/) geladen und als Container ausgeführt. Mehr Informationen zu Ghost sind [hier](https://ghost.org/).
