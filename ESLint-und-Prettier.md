@@ -1,0 +1,1 @@
+ESLint und Prettier sind Tools zur statischen Code-Analyse, die mit `npm run lint` ausführbar sind. `npm run lint-fix` behebt gefundene Fehler automatisch.
