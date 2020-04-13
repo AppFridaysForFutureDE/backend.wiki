@@ -1,1 +1,1 @@
-# Node.js
+[Node.js](https://nodejs.org/en/) ist eine JavaScript-Laufzeitumgebung, die für die effiziente Backendentwicklung designt ist. Sie basiert auf Googles [V8](https://v8.dev/).
