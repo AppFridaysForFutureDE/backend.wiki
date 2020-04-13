@@ -1,1 +1,3 @@
-# MongoDB
+MongoDB ist ein NoSQL-Datenbanksystem. Wir führen es als Docker-Container aus, der als Image von [Dockerhub](https://hub.docker.com/) geladen wird.
+Zugriffe auf die Datenbank erfolgen in JSON-ähnlichen Queries und Objekte (genannt Dokumente) werden in einem JSON-ähnlichen Format gespeichert und zurückgegeben.
+Zum Zugriff auf die Datenbank aus unserem Code verwenden wir das npm-Package [Mongoose](https://www.npmjs.com/package/mongoose). Weitere Information zu MongoDB findet man [hier](https://www.mongodb.com/de)
