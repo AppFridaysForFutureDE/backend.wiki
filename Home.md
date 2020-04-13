@@ -13,5 +13,7 @@ Hier erhälst du einen kurzen Überblick über das Repository.
 * [Jest](wiki/Jest)
 
 ## Codebase
+`//TODO: Add Codebase overview`
 
 ## Konfiguration des Produktivsystems
+* [nginx-Konfiguration](wiki/nginx)
