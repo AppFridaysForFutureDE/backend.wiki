@@ -1,0 +1,1 @@
+Jest ist ein Tool für Unittests. Es kann mit `npm test` gestartet werden und führt alle Tests aus, die im Ordner /src/tests liegen
