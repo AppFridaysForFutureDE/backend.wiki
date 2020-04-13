@@ -1,0 +1,1 @@
+Nodemon ist ein Tool, das Node.js automatisch neustartet, sobald es Codeänderungen erkennt. So muss man nicht bei jeder Änderung den Docker-Container neu starten. Es wird dank unterschiedlicher Docker-Konfigurationen nicht auf dem Produktivsystem ausgeführt.
