@@ -4,6 +4,9 @@ Hier erhälst du einen kurzen Überblick über das Repository.
 
 ## Technologien
 * [Docker](wiki/Docker)
+* [Node.js](wiki/Node.js)
+* [MongoDB](wiki/MongoDB)
+* [Ghost](wiki/Ghost)
 
 ## Unterstützung bei der Entwicklung
 
