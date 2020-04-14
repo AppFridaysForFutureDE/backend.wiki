@@ -17,4 +17,4 @@ Hier erhälst du einen kurzen Überblick über das Repository.
 
 ## Konfiguration des Produktivsystems
 * [nginx-Konfiguration](wiki/nginx)
-* [Ghost Konfiguration](wiki/Konfiguration-Ghost)
+* [Ghost Konfiguration](wiki/konfiguration-ghost)
