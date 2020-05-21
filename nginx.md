@@ -6,3 +6,5 @@ Wie verwenden nginx für Routing, Caching und Authentification auf dem Produktiv
 * Bei einem 404 Error wird eine statische HTML-Seite zurückgegeben
 
 Das Repository https://github.com/AppFridaysForFutureDE/static ist auf dem Produktions-Server im Verzeichnis /var/www/html/static zu finden
+
+Die NGINX config befindet sich in /etc/nginx/sites-available/default
