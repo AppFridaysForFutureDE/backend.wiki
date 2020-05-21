@@ -4,3 +4,5 @@ Wie verwenden nginx für Routing, Caching und Authentification auf dem Produktiv
 * Der Pfad /api wird 30 Minuten lang gecachet und leitet zum Express-Container weiter
 * Der Pfad /ghost leitet zum Ghost-Container weiter
 * Bei einem 404 Error wird eine statische HTML-Seite zurückgegeben
+
+Das Repository https://github.com/AppFridaysForFutureDE/static ist auf dem Produktions-Server im Verzeichnis /var/www/html/static zu finden
