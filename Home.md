@@ -18,3 +18,6 @@ Hier erhälst du einen kurzen Überblick über das Repository.
 ## Konfiguration des Produktivsystems
 * [nginx-Konfiguration](wiki/nginx)
 * [Ghost Konfiguration](wiki/konfiguration-ghost)
+
+## System Kontext
+![System Kontext Diagrann](https://app.fffutu.re/img/system-context.png)
