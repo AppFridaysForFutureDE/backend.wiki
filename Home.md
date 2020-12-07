@@ -20,4 +20,4 @@ Hier erhälst du einen kurzen Überblick über das Repository.
 * [Ghost Konfiguration](wiki/konfiguration-ghost)
 
 ## System Kontext
-![System Kontext Diagrann](https://app.fffutu.re/img/system-context.png)
+![System Kontext Diagramm](https://app.fffutu.re/img/system-context.png)
